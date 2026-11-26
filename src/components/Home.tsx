@@ -14,7 +14,7 @@ export default function Home({ progreso }: { progreso: Progreso }) {
       <section className="card !p-6 sm:!p-8">
         <Cabecera titulo="Estudia IA de forma estructurada">
           Una guía interactiva con {CURSO.modulos.length} módulos: desde los fundamentos de los modelos y el aprendizaje automático
-          hasta agentes, MCP, harness engineering, metodologías de desarrollo con IA, proyectos prácticos y una biblioteca de recursos.
+          hasta agentes, MCP, harness engineering, metodologías, aplicaciones RAG, seguridad en IA y laboratorios prácticos.
           Marca lo que vas completando y comprueba lo aprendido con las autoevaluaciones.
         </Cabecera>
         <div className="mt-4">

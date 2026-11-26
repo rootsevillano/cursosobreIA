@@ -18,6 +18,7 @@ import { escribir, RAIZ_APP, RUTA_CURSO, cargarCurso } from './lib/util.mjs'
 import { markdownABloques, quitarBloquesNoCastellano } from './lib/markdown.mjs'
 import { catalogoAwesome, traducirBloques } from './lib/catalogos.mjs'
 import { leccionesCurriculo } from './lib/curriculo.mjs'
+import { MODULOS_ZOOMCAMP_SEGURIDAD } from './lib/contenido-zoomcamp-seguridad.mjs'
 
 const FUENTES = join(RAIZ_APP, 'tools', 'fuentes')
 const EXT_CODIGO = { '.ts': 'ts', '.js': 'ts', '.json': 'json', '.py': 'python', '.sh': 'text', '.txt': 'text', '.yaml': 'text', '.yml': 'text', '.md': null }
@@ -364,7 +365,7 @@ const nuevos = [
 
 const resultado = {
   version: curso.version,
-  modulos: [...modulos, ...nuevos].sort((a, b) => Number(a.id.slice(1)) - Number(b.id.slice(1))),
+  modulos: [...modulos, ...nuevos, ...MODULOS_ZOOMCAMP_SEGURIDAD].sort((a, b) => Number(a.id.slice(1)) - Number(b.id.slice(1))),
   glosario: curso.glosario,
 }
 escribir(RUTA_CURSO, JSON.stringify(resultado, null, 2) + '\n')
